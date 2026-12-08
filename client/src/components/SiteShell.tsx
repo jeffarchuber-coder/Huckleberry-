@@ -21,6 +21,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
             <Link href="/reviews">Reviews</Link>
             <Link href="/guides">Guides</Link>
             <Link href="/checklist">Checklist</Link>
+            <Link href="/partners">Partners</Link>
             <Link href="/contact">Contact</Link>
           </nav>
           <details className="mobile-nav">
@@ -31,6 +32,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
               <Link href="/checklist">Checklist</Link>
               <Link href="/how-we-review">How we review</Link>
               <Link href="/about">About</Link>
+              <Link href="/partners">Partners</Link>
               <Link href="/contact">Contact</Link>
             </nav>
           </details>
@@ -55,6 +57,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
             <Link href="/about">About</Link>
             <Link href="/privacy-policy">Privacy policy</Link>
             <Link href="/contact">Contact</Link>
+            <Link href="/partners">Partner with us</Link>
             <Link href="/affiliate-disclosure">Affiliate disclosure</Link>
             <Link href="/checklist">HTML checklist</Link>
           </nav>

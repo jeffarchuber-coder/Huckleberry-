@@ -21,6 +21,10 @@ const Guides = lazy(() => import("./pages/Guides"));
 const GuideDetail = lazy(() => import("./pages/GuideDetail"));
 const HowWeReview = lazy(() => import("./pages/HowWeReview"));
 const About = lazy(() => import("./pages/About"));
+const PartnersHome = lazy(() => import("./pages/partners/PartnersHome"));
+const PartnerVertical = lazy(() => import("./pages/partners/PartnerVertical"));
+const MediaKit = lazy(() => import("./pages/partners/MediaKit"));
+const PartnerApply = lazy(() => import("./pages/partners/PartnerApply"));
 
 
 function Router() {
@@ -40,6 +44,10 @@ function Router() {
         <Route path="/guides" component={Guides} />
         <Route path="/how-we-review" component={HowWeReview} />
         <Route path="/about" component={About} />
+        <Route path="/partners/apply" component={PartnerApply} />
+        <Route path="/partners/media-kit" component={MediaKit} />
+        <Route path="/partners/:vertical" component={PartnerVertical} />
+        <Route path="/partners" component={PartnersHome} />
         <Route path="/404" component={NotFound} />
         {/* Final fallback route */}
         <Route component={NotFound} />
