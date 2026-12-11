@@ -26,7 +26,7 @@ const intents: Intent[] = [
   { keys: ["coupon", "ppc", "brand bid", "trademark", "incentiv", "cashback", "toolbar", "pop-up", "popup"], answer: "No. We do not run coupon or deal pages, bid on your brand terms in PPC, send incentivized or cashback traffic, or use pop-ups, countdown timers, or fake urgency." },
   { keys: ["disclos", "ftc"], answer: "Every affiliate link is disclosed near the link and on our dedicated disclosure page. Disclosure is FTC-compliant and written in plain English.", link: { href: "/affiliate-disclosure", label: "Read our disclosure" } },
   { keys: ["standard", "editorial", "how you review", "methodology", "source"], answer: "Five published standards: label the work honestly, use primary sources, show the trade-offs, no invented ratings, and correct the record with a date.", link: { href: "/how-we-review", label: "Read the standards" } },
-  { keys: ["who", "about", "founder", "jeff", "location", "where", "florida", "company", "llc"], answer: "My Huckleberry Life LLC is a small family-run team in Fort Myers, Florida. We came out of restaurants and 20+ years of outside sales — sitting at kitchen tables with families. Jeff reads the partner inbox.", link: { href: "/about", label: "About us" } },
+  { keys: ["who", "about", "founder", "location", "where", "florida", "company", "llc"], answer: "My Huckleberry Life LLC is a home-safety information and affiliate publishing company in Fort Myers, Florida. A person reads the partner inbox.", link: { href: "/about", label: "About us" } },
   { keys: ["apply", "join", "sign up", "get started", "partner with", "work with"], answer: `Great. The application takes about four minutes. We reply within ${RESPONSE_TIME}.`, link: { href: "/partners/apply", label: "Apply now" } },
   { keys: ["correct", "update", "outdated", "wrong", "error", "price change"], answer: "Send us the source and we will check it, fix it, and date the change. We prefer a useful correction to a tidy page with a stale fact." },
 ];
@@ -52,7 +52,7 @@ function answer(input: string): Msg {
   if (best) return { from: "bot", text: best.answer, link: best.link };
   return {
     from: "bot",
-    text: "I don't want to guess on that one. Send it to Jeff and you'll get a real answer from a person.",
+    text: "I don't want to guess on that one. Email the partner desk and you'll get a real answer from a person.",
   };
 }
 
@@ -156,10 +156,10 @@ export function PartnerChat() {
           </form>
           <a
             className="p-chat-human"
-            href={mailtoLink(PARTNER_SUBJECT, `Hi Jeff,\n\n[Your question]\n\n— Chat so far —\n${transcript}`)}
+            href={mailtoLink(PARTNER_SUBJECT, `Hello,\n\n[Your question]\n\n— Chat so far —\n${transcript}`)}
             onClick={() => track("partner_chat_email")}
           >
-            <Mail aria-hidden="true" /> Talk to a person — email Jeff
+            <Mail aria-hidden="true" /> Talk to a person — email us
           </a>
         </section>
       )}

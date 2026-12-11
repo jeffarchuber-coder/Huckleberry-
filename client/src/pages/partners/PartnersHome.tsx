@@ -255,12 +255,12 @@ export default function PartnersHome() {
         <section className="closing-section" aria-labelledby="p-close">
           <div className="shell closing-grid">
             <div>
-              <p className="eyebrow">From the founder</p>
+              <p className="eyebrow">Who we are</p>
               <h2 id="p-close">Nobody pays us to tell families what to buy.</h2>
               <p className="lede compact">
-                We came out of restaurants and more than 20 years of outside sales, sitting at kitchen tables in
-                other people's houses. If your product helps an older adult stay safe at home and you'll stand
-                behind your terms in writing, we want to tell families about it. — Jeff, My Huckleberry Life
+                My Huckleberry Life LLC is a home-safety information and affiliate publishing company in Fort
+                Myers, Florida. If your product helps an older adult stay safe at home and you'll stand behind
+                your terms in writing, we want to tell families about it.
               </p>
             </div>
             <div className="p-close-actions">

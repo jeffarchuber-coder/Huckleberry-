@@ -144,11 +144,10 @@ export default function Home() {
             </div>
             <div className="founder-copy">
               <p>
-                My Huckleberry Life is a small family-run team based in Fort Myers, Florida —
-                The 239. We came out of restaurants and more than 20 years of outside sales,
-                sitting at kitchen tables in other people’s houses. A lot of our neighbors are
-                in their seventies and eighties and want to stay right where they are. So do our
-                own parents.
+                My Huckleberry Life LLC is a home-safety information and affiliate publishing
+                company based in Fort Myers, Florida — The 239. We serve older adults who want to
+                stay independent at home and the family members helping them make practical
+                home-safety and medical-alert decisions.
               </p>
               <p>
                 We started this because we got tired of watching families buy the wrong thing
@@ -159,7 +158,7 @@ export default function Home() {
                 Nobody pays us to tell you what to buy. When we think something isn’t worth your
                 money, we say so.
               </blockquote>
-              <p className="signature">— Jeff and the team at My Huckleberry Life</p>
+              <p className="signature">— My Huckleberry Life LLC</p>
             </div>
           </div>
         </section>

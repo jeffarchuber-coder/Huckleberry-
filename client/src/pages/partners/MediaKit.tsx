@@ -20,7 +20,7 @@ import {
 } from "@/lib/partnerData";
 
 export default function MediaKit() {
-  const requestBody = "Hi Jeff,\n\nPlease send current audience numbers for My Huckleberry Life.\n\nCompany:\nProduct category:\nProgram / network:\n";
+  const requestBody = "Hello,\n\nPlease send current audience numbers for My Huckleberry Life.\n\nCompany:\nProduct category:\nProgram / network:\n";
   return (
     <PartnerShell>
       <PageMeta

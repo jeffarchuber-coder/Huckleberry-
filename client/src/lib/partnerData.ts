@@ -312,7 +312,7 @@ export const faqs = [
   },
   {
     q: "How fast do you respond?",
-    a: `We reply to every partner application within ${RESPONSE_TIME}. A person reads every message — Jeff reads the inbox.`,
+    a: `We reply to every partner application within ${RESPONSE_TIME}. A person reads every message.`,
   },
 ];
 

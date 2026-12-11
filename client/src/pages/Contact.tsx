@@ -1,6 +1,5 @@
 /**
- * Fort Myers Field Guide: contact is personal and direct—one real person,
- * one real inbox, and no invented office hours or support promises.
+ * Company contact details without personal attribution.
  */
 import { Mail, MapPin } from "lucide-react";
 import { PageMeta } from "@/components/PageMeta";
@@ -11,7 +10,7 @@ export default function Contact() {
     <SiteShell>
       <PageMeta
         title="Contact | My Huckleberry Life"
-        description="Contact Jeff and the My Huckleberry Life team in Fort Myers, Florida."
+        description="Contact My Huckleberry Life LLC in Fort Myers, Florida about home safety, medical alerts, and the free checklist."
         path="/contact"
       />
       <main id="main-content" className="contact-page">
@@ -21,7 +20,7 @@ export default function Contact() {
             <h1>Tell us what you’re trying to figure out.</h1>
             <p className="page-deck">
               A home-safety question. A checklist problem. A product you want us to look at.
-              Send it plain. Jeff reads the inbox.
+              Send it to My Huckleberry Life. We read the inbox.
             </p>
           </div>
           <section className="contact-card" aria-labelledby="contact-email">
