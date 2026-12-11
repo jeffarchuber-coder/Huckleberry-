@@ -83,7 +83,7 @@ export default function PrivacyPolicy() {
             <h2>Your request</h2>
             <p>
               You can ask what information we hold about you, request a correction or deletion,
-              or ask a privacy question by emailing <a href="mailto:jeffarchuber@gmail.com?subject=My%20Huckleberry%20Life%20privacy%20request">jeffarchuber@gmail.com</a>.
+              or ask a privacy question by emailing <a href="mailto:support@myhuckleberrylife.com?subject=My%20Huckleberry%20Life%20privacy%20request">support@myhuckleberrylife.com</a>.
               We may need to confirm that the address belongs to you before changing a record.
             </p>
           </section>

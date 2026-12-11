@@ -72,7 +72,7 @@ export default function AffiliateDisclosure() {
           <section>
             <h2>Questions</h2>
             <p>
-              Ask about a specific relationship at <a href="mailto:jeffarchuber@gmail.com?subject=Affiliate%20disclosure%20question">jeffarchuber@gmail.com</a>.
+              Ask about a specific relationship at <a href="mailto:support@myhuckleberrylife.com?subject=Affiliate%20disclosure%20question">support@myhuckleberrylife.com</a>.
             </p>
           </section>
         </div>

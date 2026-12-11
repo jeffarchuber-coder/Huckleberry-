@@ -27,7 +27,7 @@ export default function Contact() {
             <Mail aria-hidden="true" />
             <div>
               <p className="card-label" id="contact-email">Email</p>
-              <a href="mailto:jeffarchuber@gmail.com?subject=My%20Huckleberry%20Life%20question">jeffarchuber@gmail.com</a>
+              <a href="mailto:support@myhuckleberrylife.com?subject=My%20Huckleberry%20Life%20question">support@myhuckleberrylife.com</a>
               <p>We read messages Monday through Friday and reply as soon as we can.</p>
             </div>
             <MapPin aria-hidden="true" />

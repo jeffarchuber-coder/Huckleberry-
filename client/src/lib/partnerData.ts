@@ -9,7 +9,7 @@
  *   partner has given written permission.
  */
 
-export const PARTNER_EMAIL = "jeffarchuber@gmail.com";
+export const PARTNER_EMAIL = "support@myhuckleberrylife.com";
 export const PARTNER_SUBJECT = "Partnership inquiry — My Huckleberry Life";
 export const RESPONSE_TIME = "five business days";
 
