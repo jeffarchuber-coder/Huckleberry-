@@ -50,6 +50,45 @@ Thank you,
 My Huckleberry Life LLC
 support@myhuckleberrylife.com
 
+---
+
+## How the networks work (FlexOffers, AWIN, ShareASale, Cuelinks, Amazon)
+
+You don't mail a letter to a network. You:
+1. Sign up once as a **publisher** on the network's website (needs your legal name, tax form W-9, payout bank details).
+2. Inside the network, **apply to each brand** (Moen, MobileHelp, FireAvert…).
+3. Each application has a box like "Tell us about your site / promotional methods."
+   Paste the text below into that box.
+
+Direct letters (template above) are only for brands with no network program:
+Drive Medical, Aloe Care, Lively, UnaliWear. Their contact addresses are **not
+collected yet**: use the "Partners", "Affiliates" or "Contact" page on each brand's
+own website. Don't guess an email address.
+
+## Network / brand application text (paste into "About your site")
+
+My Huckleberry Life (myhuckleberrylife.com) is an editorial publisher of research-based
+home-safety guides for adults 65+ and the family members who help them stay in their own
+homes. My Huckleberry Life LLC is based in Fort Myers, Florida.
+
+What we publish: product research briefs and buyer's guides on medical-alert systems,
+fall prevention, bathroom safety, mobility aids, and kitchen fire safety. Each brief cites
+the manufacturer's own specifications, manuals, warranty and return terms, and states
+where a product may not fit.
+
+How we promote: organic search content, our email newsletter (double opt-in), and
+short educational videos on YouTube, Facebook and Instagram that link back to our guides.
+We do not use coupon or deal pages, PPC bidding on brand terms, incentivized or cashback
+traffic, pop-ups, or fake urgency.
+
+Our standard is public at myhuckleberrylife.com/how-we-review: no star ratings, no invented
+testimonials, every affiliate link disclosed next to the link and on our affiliate disclosure
+page. A commission never changes what we write.
+
+Products of yours we already cover: [PRODUCTS].
+
+Contact: [Your name], My Huckleberry Life LLC, support@myhuckleberrylife.com
+
 ## Sources
 - https://www.flexoffers.com/affiliate-programs/moen-affiliate-program
 - https://www.cuelinks.com/campaigns/moen-affiliate-program
