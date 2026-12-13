@@ -76,8 +76,8 @@ fall prevention, bathroom safety, mobility aids, and kitchen fire safety. Each b
 the manufacturer's own specifications, manuals, warranty and return terms, and states
 where a product may not fit.
 
-How we promote: organic search content, our email newsletter (double opt-in), and
-short educational videos on YouTube, Facebook and Instagram that link back to our guides.
+How we promote: organic search content and our email newsletter (double opt-in). Weekly
+short educational videos for YouTube, Facebook and Instagram start in [MONTH YEAR].
 We do not use coupon or deal pages, PPC bidding on brand terms, incentivized or cashback
 traffic, pop-ups, or fake urgency.
 
