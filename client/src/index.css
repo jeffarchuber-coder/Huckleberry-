@@ -1082,6 +1082,12 @@
   font-weight: 800;
 }
 
+.reading-shell a.button:not(.button-light),
+.contact-page a.button:not(.button-light),
+.checklist-content a.button:not(.button-light) {
+  color: #fffaf1;
+}
+
 .policy-note {
   margin: 2rem 0 0;
   border-left: 4px solid #a84121;
@@ -1488,14 +1494,15 @@
 .category-callouts strong { max-width: 22ch; font-family: Georgia, "Times New Roman", serif; font-size: 1.55rem; line-height: 1.08; }
 .category-callouts svg { align-self: end; color: #a84121; }
 
-.review-header { padding: clamp(3rem, 7vw, 6rem) 0; background: #f5efe2; }
+.review-header { padding: clamp(3rem, 7vw, 6rem) 0 clamp(1.5rem, 3vw, 2.5rem); background: #f5efe2; }
 .back-link { display: inline-block; margin-bottom: 2rem; color: #7d311b; font-size: 0.78rem; font-weight: 900; }
 .review-brand-heading { margin: 0.65rem 0 0; color: #a84121; font-size: 1rem; font-weight: 900; }
 .research-stamp { display: flex; max-width: 44rem; align-items: flex-start; gap: 0.6rem; border-top: 1px solid #cfc3b4; margin: 2rem 0 0; padding-top: 1rem; color: #5d534a; font-size: 0.82rem; font-weight: 800; line-height: 1.45; }
 .research-stamp svg { flex: 0 0 1.25rem; color: #a84121; }
 .field-note { display: grid; gap: 0.35rem; max-width: 42rem; border-top: 2px solid #2d2925; border-bottom: 1px solid #cfc3b4; margin: 2rem 0; padding: 0.8rem 0; color: #4e4640; font-family: Georgia, "Times New Roman", serif; font-size: 1.04rem; font-style: italic; line-height: 1.4; }
 .field-note span { color: #a84121; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 0.7rem; font-style: normal; font-weight: 900; letter-spacing: 0.11em; text-transform: uppercase; }
-.review-article { padding: clamp(3.5rem, 7vw, 6rem) 0; }
+.review-article { padding: clamp(2rem, 4vw, 3rem) 0 clamp(3.5rem, 7vw, 6rem); }
+.review-article section:first-of-type { margin-top: 0; }
 .buyer-question { color: #342e29 !important; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.35rem, 3vw, 1.85rem); font-weight: 700; line-height: 1.35; }
 .evidence-list { margin: 0; padding: 0; list-style: none; }
 .evidence-list li { position: relative; border-bottom: 1px solid #ddd2c3; padding: 1rem 0 1rem 2rem; }
