@@ -14,15 +14,14 @@ confirmed on the network before applying. Nothing here is signed up yet.
 | 7 | Medical Guardian | MG Mini Lite (on site now) | Reported (ShareASale) | Confirm on ShareASale / Awin | Third-party directory only; unverified. |
 | 8 | Bay Alarm Medical | SOS Home (on site now) | Reported (ShareASale) | Confirm on ShareASale / Awin | Third-party directory only; unverified. |
 | 9 | MobileHelp | Micro (on site now) | Reported (FlexOffers) | Confirm on FlexOffers | Third-party directory only; unverified. |
-| 10 | Lively (Best Buy Health) | Mobile2 (on site now) | **Yes** (CJ Affiliate) | shop.lively.com/pages/affiliate-program | Free to join; page was last updated over a year ago, so confirm terms on CJ. |
+| 10 | Lively (Best Buy Health) | Mobile2 (on site now) | Yes (CJ Affiliate) | shop.lively.com/pages/affiliate-program | Free to join; page was last updated over a year ago, so confirm terms on CJ. |
 | 11 | Aloe Care Health | Health Essentials (on site now) | Not found | aloecare.com; only published contact is press: press@getaloecare.com | No affiliate or partner form found. Their partners are insurers and home-care agencies. Send the letter to the press contact and ask to be routed. |
-| 12 | UnaliWear | Kanega Watch (on site now) | **Yes** | unaliwear.com/affiliate-program; community@unaliwear.com, 888-343-1513 | Wants senior-focused affiliates, not coupon sites — a good fit. |
+| 12 | UnaliWear | Kanega Watch (on site now) | Yes | unaliwear.com/affiliate-program; community@unaliwear.com, 888-343-1513 | Wants senior-focused affiliates, not coupon sites — a good fit. |
 
 Fastest wins this week: Amazon Associates (covers Drive, HurryCane, Stander, night lights,
 Apple Watch via Amazon), FlexOffers (Moen, MobileHelp), AWIN (FireAvert), ShareASale/Awin
 (Medical Guardian, Bay Alarm), Stander ambassador form.
 
----
 
 ## Letter template (for companies with no network program)
 
@@ -45,16 +44,16 @@ myhuckleberrylife.com/partners.
 
 Could you point me to the right program or contact?
 
-Thank you,
-[Your name]
-My Huckleberry Life LLC
+Thank you,  
+[Your name]  
+My Huckleberry Life LLC  
 support@myhuckleberrylife.com
 
----
 
 ## How the networks work (FlexOffers, AWIN, ShareASale, Cuelinks, Amazon)
 
 You don't mail a letter to a network. You:
+
 1. Sign up once as a **publisher** on the network's website (needs your legal name, tax form W-9, payout bank details).
 2. Inside the network, **apply to each brand** (Moen, MobileHelp, FireAvert…).
 3. Each application has a box like "Tell us about your site / promotional methods."
