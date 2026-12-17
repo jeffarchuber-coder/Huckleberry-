@@ -1564,3 +1564,7 @@
   .caution-section > svg { display: none; }
   .source-actions .button { width: auto; }
 }
+
+/* Unresolved source questions: plain bullets so they never read as confirmed facts. */
+.open-questions { margin: 0; padding-left: 1.2rem; list-style: disc; }
+.open-questions li { display: list-item; margin: 0 0 0.75rem; padding-left: 0.25rem; }

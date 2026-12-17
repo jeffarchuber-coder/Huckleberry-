@@ -13,6 +13,16 @@ review_routes = [
     "/reviews/medical-alerts/aloe-care-health-essentials",
     "/reviews/medical-alerts/lively-mobile2",
     "/reviews/medical-alerts/kanega-watch",
+    "/reviews/medical-alerts/apple-watch-fall-detection",
+    "/reviews/fall-prevention/moen-securemount-grab-bar",
+    "/reviews/fall-prevention/stander-security-pole-curve-grab-bar",
+    "/reviews/fall-prevention/stander-bed-rail-advantage",
+    "/reviews/fall-prevention/drive-transfer-tub-bench",
+    "/reviews/fall-prevention/drive-raised-toilet-seat-arms",
+    "/reviews/fall-prevention/hurrycane-freedom-edition",
+    "/reviews/fall-prevention/drive-nitro-rollator",
+    "/reviews/fall-prevention/motion-sensor-night-lights",
+    "/reviews/home-safety/fireavert-stove-shutoff",
 ]
 guide_routes = [
     "/guides/medical-alerts-home-or-away",
