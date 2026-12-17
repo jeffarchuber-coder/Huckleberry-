@@ -36,7 +36,7 @@ function Router() {
         <Route path="/contact" component={Contact} />
         <Route path="/affiliate-disclosure" component={AffiliateDisclosure} />
         <Route path="/checklist" component={Checklist} />
-        <Route path="/reviews/medical-alerts/:slug" component={ProductReview} />
+        <Route path="/reviews/:category/:slug" component={ProductReview} />
         <Route path="/reviews/medical-alerts" component={MedicalAlerts} />
         <Route path="/reviews/fall-prevention" component={FallPrevention} />
         <Route path="/reviews" component={Reviews} />

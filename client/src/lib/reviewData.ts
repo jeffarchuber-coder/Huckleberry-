@@ -3,7 +3,18 @@
  * Never convert these summaries into personal testing claims, scores, or ratings.
  */
 
+export type ReviewCategory = "medical-alerts" | "fall-prevention" | "home-safety";
+
+export const reviewCategories: Record<ReviewCategory, { label: string; hub: string; hubLabel: string }> = {
+  "medical-alerts": { label: "Medical-alert briefs", hub: "/reviews/medical-alerts", hubLabel: "Medical-alert research" },
+  "fall-prevention": { label: "Fall-prevention briefs", hub: "/reviews/fall-prevention", hubLabel: "Fall-prevention research" },
+  "home-safety": { label: "Home-safety briefs", hub: "/reviews", hubLabel: "Review desk" }
+};
+
+export type ReviewSource = { label: string; url: string };
+
 export type Review = {
+  category: ReviewCategory;
   slug: string;
   product: string;
   brand: string;
@@ -12,15 +23,24 @@ export type Review = {
   summary: string;
   verified: string[];
   cautions: string[];
+  /** Things the published sources disagree on or do not settle yet. */
+  openQuestions?: string[];
   officialUrl: string;
-  supportUrl: string;
-  termsUrl: string;
-  privacyUrl: string;
+  supportUrl?: string;
+  termsUrl?: string;
+  privacyUrl?: string;
+  /** When present, replaces the default terms/privacy source list. */
+  sources?: ReviewSource[];
+  /** Plain description of which materials were read, e.g. "manufacturer and retailer materials". */
+  sourceBasis?: string;
   reviewedOn: string;
 };
 
+export const reviewPath = (review: Review) => `/reviews/${review.category}/${review.slug}`;
+
 export const reviews: Review[] = [
   {
+    category: "medical-alerts",
     slug: "medical-guardian-mg-mini-lite",
     product: "MG Mini Lite",
     brand: "Medical Guardian",
@@ -44,6 +64,7 @@ export const reviews: Review[] = [
     reviewedOn: "September 4, 2026"
   },
   {
+    category: "medical-alerts",
     slug: "bay-alarm-medical-sos-home",
     product: "SOS Home",
     brand: "Bay Alarm Medical",
@@ -67,6 +88,7 @@ export const reviews: Review[] = [
     reviewedOn: "September 4, 2026"
   },
   {
+    category: "medical-alerts",
     slug: "mobilehelp-micro",
     product: "Micro",
     brand: "MobileHelp",
@@ -90,6 +112,7 @@ export const reviews: Review[] = [
     reviewedOn: "September 4, 2026"
   },
   {
+    category: "medical-alerts",
     slug: "aloe-care-health-essentials",
     product: "Essentials",
     brand: "Aloe Care Health",
@@ -113,6 +136,7 @@ export const reviews: Review[] = [
     reviewedOn: "September 4, 2026"
   },
   {
+    category: "medical-alerts",
     slug: "lively-mobile2",
     product: "Lively Mobile2",
     brand: "Lively from Best Buy Health",
@@ -136,6 +160,7 @@ export const reviews: Review[] = [
     reviewedOn: "September 4, 2026"
   },
   {
+    category: "medical-alerts",
     slug: "kanega-watch",
     product: "Kanega Watch",
     brand: "UnaliWear",
@@ -157,6 +182,317 @@ export const reviews: Review[] = [
     termsUrl: "https://www.unaliwear.com/consumer-terms-n-conditions/",
     privacyUrl: "https://www.unaliwear.com/privacy-policy/",
     reviewedOn: "September 4, 2026"
+  },
+  {
+    category: "medical-alerts",
+    slug: "apple-watch-fall-detection",
+    product: "Apple Watch Fall Detection",
+    brand: "Apple",
+    format: "Smartwatch feature · no monitoring service",
+    buyerQuestion: "Can a watch a parent already wears call for help after a hard fall, without a monitored alert plan?",
+    summary: "A built-in Apple Watch feature that can alert, then call emergency services and notify emergency contacts if the wearer does not respond after a hard fall.",
+    verified: [
+      "Apple Support says that after a hard fall the watch taps the wrist, sounds an alarm, and shows an alert to call emergency services or dismiss.",
+      "If the wearer does not respond and is motionless for about one minute, Apple says a 30-second countdown starts, then the watch calls emergency services, plays a message with the location, and messages emergency contacts. Medical ID is shared if it is set up.",
+      "Apple says the call needs cellular, satellite, or Wi-Fi Calling through the watch or a nearby iPhone, and Wrist Detection must be on.",
+      "Apple says fall detection turns on automatically when the age entered is 55 or older. For ages 18 to 55 on newer setups it is on during workouts only by default. It is available to adults 18 and older."
+    ],
+    cautions: [
+      "Apple states the watch cannot detect all falls, and high-impact activity can be mistaken for a fall.",
+      "This is not a monitored medical-alert service. Calls go to emergency services and the contacts set up on the phone, not to a monitoring center.",
+      "The watch must be worn, charged, and connected for the call to go through."
+    ],
+    openQuestions: [
+      "Apple’s pages describe the 55 age cutoff slightly differently. Check the Emergency SOS settings in the Watch app on the paired iPhone to see whether fall detection is on.",
+      "Compare with the monitored medical-alert briefs on this site if a response center matters to your family."
+    ],
+    officialUrl: "https://support.apple.com/HT208944",
+    supportUrl: "https://support.apple.com/guide/watch/apd34c409704",
+    sources: [
+      { label: "Apple Support: Use fall detection with Apple Watch", url: "https://support.apple.com/HT208944" },
+      { label: "Apple Watch User Guide: fall detection", url: "https://support.apple.com/guide/watch/apd34c409704" }
+    ],
+    sourceBasis: "Apple’s support materials",
+    reviewedOn: "December 13, 2026"
+  },
+  {
+    category: "fall-prevention",
+    slug: "moen-securemount-grab-bar",
+    product: "Home Care Grab Bar with SecureMount",
+    brand: "Moen",
+    format: "Wall-mounted bathroom grab bar",
+    buyerQuestion: "Can a grab bar be anchored securely where there is no wall stud?",
+    summary: "A wall-mounted bathroom grab bar that can use Moen’s SecureMount anchors to attach where a wall stud is not available.",
+    verified: [
+      "Moen’s brochure says SecureMount grab bars are tested to withstand a 500 lb pull when installed according to the instructions.",
+      "Retailer listings for the SecureMount anchor rate the anchor itself at 300 lb, lower than the bar claim.",
+      "Moen says the bar must sit over a wood stud unless SecureMount anchors are used. Horizontal bars often cannot reach two studs, so an anchor covers the off-stud end.",
+      "Moen says diagonal mounting is only for bars 24 inches or longer, and points to ADA guidelines for placement."
+    ],
+    cautions: [
+      "Every strength figure depends on installation that follows the instructions. A bar is only as strong as its attachment and the wall behind it.",
+      "Use the lower 300 lb anchor figure as the conservative number until the exact product’s paperwork says otherwise.",
+      "A suction-cup bar is a different product and is not a substitute for an anchored bar."
+    ],
+    openQuestions: [
+      "The 500 lb figure (Moen, for the bar) and the 300 lb figure (retailers, for the anchor) describe different parts. Confirm both on the paperwork for the exact model.",
+      "Read the current instruction sheet for the exact model number before installing."
+    ],
+    officialUrl: "https://assets.moen.com/moencom/documents/literature-center/BA0721.pdf",
+    supportUrl: "https://assets.moen.com/shared/docs/instruction-sheets/ins12305.pdf",
+    sources: [
+      { label: "Moen brochure BA0721", url: "https://assets.moen.com/moencom/documents/literature-center/BA0721.pdf" },
+      { label: "Moen SecureMount specification sheet", url: "https://assets.moen.com/shared/docs/product-specifications/sma1002chsp.pdf" },
+      { label: "Moen instruction sheet", url: "https://assets.moen.com/shared/docs/instruction-sheets/ins12305.pdf" },
+      { label: "Retailer listing: Moen 300 lb mounting anchor", url: "https://www.doitbest.com/product/403311/moen-home-care-300-lb-stainless-steel-grab-bar-mounting-anchor-403311/" }
+    ],
+    sourceBasis: "manufacturer and retailer materials",
+    reviewedOn: "December 13, 2026"
+  },
+  {
+    category: "fall-prevention",
+    slug: "stander-security-pole-curve-grab-bar",
+    product: "Security Pole & Curve Grab Bar",
+    brand: "Stander",
+    format: "Floor-to-ceiling support pole",
+    buyerQuestion: "Is there a sturdy handhold for getting up from a couch or bed without drilling into the wall?",
+    summary: "A tension-mounted floor-to-ceiling pole with a curved grab bar, meant to give a handhold for standing and sitting.",
+    verified: [
+      "Three retailers (Lowe’s, Vitality Medical, CME Corp) list a 300 lb weight capacity.",
+      "It is held in place by tension between floor and ceiling, with no drilling.",
+      "Vitality Medical lists the grab bar’s gripping range at roughly 32.5 to 52 inches above the floor.",
+      "Listings put the product weight at about 20 to 22 lb."
+    ],
+    cautions: [
+      "Vitality Medical says it is not for use inside a shower or tub.",
+      "Lowe’s says it is for flat ceilings only, not slanted or vaulted ceilings.",
+      "A tension pole relies on correct setup. Follow Stander’s installation instructions for the exact model."
+    ],
+    openQuestions: [
+      "Sellers list different ceiling-height ranges: 7 to 9 ft (CME, 10 ft with an extension), 7 ft to 9 ft 6 in (Lowe’s), and 7 to 10 ft (Vitality Medical). Confirm the range in Stander’s own manual."
+    ],
+    officialUrl: "https://www.vitalitymedical.com/stander-security-pole-and-curve-grab-bar.html",
+    sources: [
+      { label: "Lowe’s product listing", url: "https://www.lowes.com/pd/Stander-Security-Pole-and-Curve-Grab-Bar-White/1003166852" },
+      { label: "Vitality Medical product listing", url: "https://www.vitalitymedical.com/stander-security-pole-and-curve-grab-bar.html" },
+      { label: "CME Corp product listing", url: "https://www.cmecorp.com/catalog/product/view/id/5196" }
+    ],
+    sourceBasis: "retailer listings",
+    reviewedOn: "December 13, 2026"
+  },
+  {
+    category: "fall-prevention",
+    slug: "stander-bed-rail-advantage",
+    product: "Bed Rail Advantage (Model 5000)",
+    brand: "Stander",
+    format: "Adult portable bed rail",
+    buyerQuestion: "Would a bed handle make getting in and out of bed safer, and what has to be checked first?",
+    summary: "A portable bed rail that gives a handhold for getting in and out of bed. Stander’s own manual warns of an entrapment risk with all bed rails.",
+    verified: [
+      "Retailer and brochure listings give a rail 17 in wide by 22 in high, a 21 by 17 in base, about 8 lb, and support up to 400 lb.",
+      "It adjusts for mattress thickness, works on either side of the bed, and a safety strap secures the base to the bed frame.",
+      "Stander’s manual states that a risk of entrapment exists with all bed rails. Its guidelines, citing the FDA and the Hospital Bed Safety Workgroup, keep gaps under 4¾ inches.",
+      "The FDA recognizes the ASTM F3186-17 standard for adult portable bed rails and warns that soft mattresses raise entrapment risk."
+    ],
+    cautions: [
+      "Entrapment is a known risk with adult portable bed rails. Read the FDA’s consumer page and do the gap check in Stander’s guidelines before use.",
+      "Fit depends on the bed frame, mattress, and the person using it. Ask an appropriate qualified professional when there is any doubt.",
+      "Use the safety strap as described in the instructions."
+    ],
+    openQuestions: [
+      "An ASTM F3186-17 certification claim appears on a retailer page for a different version (Traveler). It is not confirmed for this model on an FDA or independent page.",
+      "Retailer and brochure listings disagree on whether assembly is needed. Check the manual.",
+      "We found no Stander-specific FDA recall in our search. Check the FDA recall database before buying."
+    ],
+    officialUrl: "https://www.vitalitymedical.com/standers-bed-rail-advantage.html",
+    supportUrl: "https://cdn.shopify.com/s/files/1/0476/1488/6056/files/stander-entrapment-prevention_1.pdf",
+    sources: [
+      { label: "Vitality Medical product listing", url: "https://www.vitalitymedical.com/standers-bed-rail-advantage.html" },
+      { label: "Stander entrapment-prevention guidelines (PDF)", url: "https://cdn.shopify.com/s/files/1/0476/1488/6056/files/stander-entrapment-prevention_1.pdf" },
+      { label: "FDA: Bed rail safety", url: "https://www.fda.gov/bedsafety" },
+      { label: "FDA: Recommendations for consumers and caregivers about adult portable bed rails", url: "https://www.fda.gov/medical-devices/adult-portable-bed-rail-safety/recommendations-consumers-and-caregivers-about-adult-portable-bed-rails" }
+    ],
+    sourceBasis: "manufacturer, retailer, and FDA materials",
+    reviewedOn: "December 13, 2026"
+  },
+  {
+    category: "fall-prevention",
+    slug: "drive-transfer-tub-bench",
+    product: "Transfer Tub Bench (12011KD-1)",
+    brand: "Drive Medical",
+    format: "Bathtub transfer bench",
+    buyerQuestion: "Would sitting down first, then sliding over the tub wall, be safer than stepping over it?",
+    summary: "A bench that straddles the tub wall so a person can sit outside the tub, then slide across instead of stepping over.",
+    verified: [
+      "Drive Medical’s spec sheet lists a 400 lb weight capacity.",
+      "The spec sheet lists a 26 in by 18.5 to 19.5 in seat, with height adjustable from 17.5 to 22.5 inches.",
+      "The listed shipping weight is 13.6 lb.",
+      "The spec sheet lists HCPCS code E0247, which can come up in insurance questions."
+    ],
+    cautions: [
+      "Measure the tub, the bathroom floor space, and the shower curtain or door before ordering.",
+      "Follow Drive Medical’s instructions for setting the leg height.",
+      "Insurance coverage is not implied by the HCPCS code. Check with the plan."
+    ],
+    openQuestions: [
+      "One Lowe’s listing says 500 lb, but Drive Medical’s own sheet says 400 lb. Use 400 lb."
+    ],
+    officialUrl: "https://shop.drivemedical.com/ca/en/products/bath-safety/transfer-benches/transfer-tub-bench/p/12011KD-1/downloadPdf",
+    sources: [
+      { label: "Drive Medical spec sheet (PDF)", url: "https://shop.drivemedical.com/ca/en/products/bath-safety/transfer-benches/transfer-tub-bench/p/12011KD-1/downloadPdf" },
+      { label: "Vitality Medical product listing", url: "https://www.vitalitymedical.com/drive-12011kd-1-transfer-tub-bench-grey-400-lbs-capacity.html" },
+      { label: "Discount Ramps product listing", url: "https://www.discountramps.com/drive-medical-plastic-transfer-bench-with-adjustable-backrest/p/12011KD-1" }
+    ],
+    sourceBasis: "manufacturer and retailer materials",
+    reviewedOn: "December 13, 2026"
+  },
+  {
+    category: "fall-prevention",
+    slug: "drive-raised-toilet-seat-arms",
+    product: "Elevated Raised Toilet Seat with Removable Padded Arms (RTL12027RA)",
+    brand: "Drive Medical",
+    format: "Raised toilet seat",
+    buyerQuestion: "Would a higher seat with arms make sitting down and standing up from the toilet easier?",
+    summary: "A raised toilet seat with removable padded arms that adds height and gives something to push from when standing.",
+    verified: [
+      "Global Industrial lists a 300 lb capacity, 18 inches between the arms, a 16.5 in depth, and a limited lifetime warranty.",
+      "A Walmart listing says it adds about 5 inches of height.",
+      "Related Drive models (12402, 12403) are also listed at 300 lb."
+    ],
+    cautions: [
+      "Some Carex-branded seats from the same company are rated 250 lb. Check the label on the exact seat.",
+      "Follow the instructions for attaching the seat to the toilet."
+    ],
+    openQuestions: [
+      "Confirm fit with a round or elongated toilet bowl for the exact model number."
+    ],
+    officialUrl: "https://www.globalindustrial.com/p/elevated-raised-toilet-seat-with-removable-padded-arms",
+    sources: [
+      { label: "Global Industrial product listing", url: "https://www.globalindustrial.com/p/elevated-raised-toilet-seat-with-removable-padded-arms" },
+      { label: "Walmart product listing", url: "https://www.walmart.com/ip/17351489" },
+      { label: "McKesson listing: Drive Medical 12403", url: "https://mms.mckesson.com/product/688939/Drive-Medical-12403" },
+      { label: "Carewell listing: Drive raised toilet seat with arms", url: "https://www.carewell.com/product/drive-raised-toilet-seat-with-arms/?sku=12402-EA1" }
+    ],
+    sourceBasis: "retailer listings",
+    reviewedOn: "December 13, 2026"
+  },
+  {
+    category: "fall-prevention",
+    slug: "hurrycane-freedom-edition",
+    product: "HurryCane Freedom Edition",
+    brand: "Drive Medical",
+    format: "Folding, free-standing cane",
+    buyerQuestion: "Would a cane that stands on its own save bending to the floor to pick it up?",
+    summary: "A folding cane with a free-standing base and adjustable height.",
+    verified: [
+      "Drive Medical says it is tested to 350 lb.",
+      "Drive Medical lists 8 height settings, with the handle at 30.5 to 37.5 inches.",
+      "It folds to about 13.75 inches and has a free-standing base.",
+      "A retailer listing shows a limited lifetime warranty."
+    ],
+    cautions: [
+      "Drive Medical notes it is a walking aid only and is not intended to absorb full body weight.",
+      "Use the height settings described in Drive Medical’s instructions."
+    ],
+    openQuestions: [
+      "The product weight (about 1 lb) comes from a single retailer listing. Confirm with Drive Medical."
+    ],
+    officialUrl: "https://drivemedicalathome.com/products/hurrycane-freedom-edition",
+    supportUrl: "https://shop.drivemedical.com/us/en/p/HCANE-PB-C2",
+    sources: [
+      { label: "Drive Medical at Home product page", url: "https://drivemedicalathome.com/products/hurrycane-freedom-edition" },
+      { label: "Drive Medical product page", url: "https://shop.drivemedical.com/us/en/p/HCANE-PB-C2" },
+      { label: "Vitality Medical product listing", url: "https://www.vitalitymedical.com/hurrycane-freedom-edition-all-terrain-folding-free-standing-walking-cane.html" }
+    ],
+    sourceBasis: "manufacturer and retailer materials",
+    reviewedOn: "December 13, 2026"
+  },
+  {
+    category: "fall-prevention",
+    slug: "drive-nitro-rollator",
+    product: "Nitro Euro Style Rollator (RTL10266)",
+    brand: "Drive Medical",
+    format: "Four-wheel rollator",
+    buyerQuestion: "Would a rollator with a seat to rest on be a better fit than a standard walker?",
+    summary: "A four-wheel aluminum rollator with a built-in seat and hand brakes.",
+    verified: [
+      "Retailer listings give the standard model a 300 lb capacity, an aluminum frame, and a push-button handle height of 33.5 to 38.25 inches.",
+      "Listings give 10 by 3 inch front wheels, 8 inch casters, and a weight of about 17.5 lb.",
+      "A heavy-duty version (10266HD) is listed at 450 lb with a 20.5 inch seat-to-floor height."
+    ],
+    cautions: [
+      "The brakes must be locked before sitting on the seat.",
+      "Specs differ across the standard, Tall, DLX, and HD versions. Match the model number to the person’s height and weight."
+    ],
+    openQuestions: [
+      "McKesson lists seat heights of 20.5 and 23.5 inches, likely standard and tall versions. Confirm for the exact model."
+    ],
+    officialUrl: "https://mms.mckesson.com/product/873746/Drive-Medical-RTL10266",
+    sources: [
+      { label: "McKesson product listing", url: "https://mms.mckesson.com/product/873746/Drive-Medical-RTL10266" },
+      { label: "Global Industrial product listing", url: "https://www.globalindustrial.com/p/4-wheel-nitro-rollator-rtl10266-euro-style-aluminum-red" },
+      { label: "Vitality Medical listing: heavy-duty Nitro (10266HD)", url: "https://www.vitalitymedical.com/heavy-duty-nitro-euro-style-walker-rollator-by-drive-medical-10266hd-black.html" }
+    ],
+    sourceBasis: "retailer listings",
+    reviewedOn: "December 13, 2026"
+  },
+  {
+    category: "fall-prevention",
+    slug: "motion-sensor-night-lights",
+    product: "Motion-Sensor Night Lights",
+    brand: "Product category · no brand selected",
+    format: "Nighttime lighting",
+    buyerQuestion: "Would better light on the walk from bed to bathroom at night help?",
+    summary: "A category brief on motion-activated night lights for the nighttime route from bed to bathroom. No specific brand has been chosen.",
+    verified: [
+      "A 2021 peer-reviewed study found that each 10-fold increase in room lighting was associated with 35% fewer falls in that area of the home.",
+      "A study of a motion-activated guiding light from bed to bathroom found promising results for nighttime fear of falling and sleep. Its effect on the number of falls was not yet proven."
+    ],
+    cautions: [
+      "These studies describe lighting in general, not any one product.",
+      "The second study did not show fewer falls. Treat better lighting as one part of a home-safety plan."
+    ],
+    openQuestions: [
+      "Choose a specific product by its maker’s specs: plug-in or battery, brightness, motion range, and auto-off timer."
+    ],
+    officialUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7949218",
+    sources: [
+      { label: "Peer-reviewed study on home lighting and falls (2021)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7949218" },
+      { label: "Peer-reviewed study on a motion-activated guiding light", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9520131" },
+      { label: "University of Nevada, Reno Extension publication", url: "https://extension.unr.edu/4h/pub.aspx?PubID=4656" }
+    ],
+    sourceBasis: "published research",
+    reviewedOn: "December 13, 2026"
+  },
+  {
+    category: "home-safety",
+    slug: "fireavert-stove-shutoff",
+    product: "Automatic Stove Shut-Off",
+    brand: "FireAvert",
+    format: "Kitchen fire-safety device",
+    buyerQuestion: "What can cut power to the stove if a pan is forgotten on a burner?",
+    summary: "A device that listens for a smoke alarm and shuts off the stove’s power or gas supply when the alarm sounds.",
+    verified: [
+      "FireAvert says the device triggers on the sound of a smoke alarm and then cuts the stove’s power source.",
+      "FireAvert sells electric and gas versions. It is reset by turning the stove’s breaker off and on.",
+      "FireAvert’s spec sheets reference UL 498A, CSA 22.2, and FCC."
+    ],
+    cautions: [
+      "It depends on a working smoke alarm within range. It does not replace a smoke alarm or an escape plan.",
+      "Installation differs between electric and gas stoves. Follow the instructions for the exact version."
+    ],
+    openQuestions: [
+      "Confirm the alarm range and which smoke alarms it works with on FireAvert’s spec sheet."
+    ],
+    officialUrl: "https://www.fireavert.com/products",
+    supportUrl: "https://cdn.shopify.com/s/files/1/0722/1755/9291/files/FireAvert_3.0_110VUnit_SpecSheet_V2_compressed.pdf",
+    sources: [
+      { label: "FireAvert products", url: "https://www.fireavert.com/products" },
+      { label: "FireAvert gas version", url: "https://fireavert.com/products/auto-stove-shutoff-gas" },
+      { label: "FireAvert 3.0 spec sheet (PDF)", url: "https://cdn.shopify.com/s/files/1/0722/1755/9291/files/FireAvert_3.0_110VUnit_SpecSheet_V2_compressed.pdf" }
+    ],
+    sourceBasis: "manufacturer materials",
+    reviewedOn: "December 13, 2026"
   }
 ];
 

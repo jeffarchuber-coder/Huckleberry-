@@ -3,7 +3,9 @@ import { Link } from "wouter";
 import { ArrowRight, SearchCheck, ShieldCheck } from "lucide-react";
 import { PageMeta } from "@/components/PageMeta";
 import { SiteShell } from "@/components/SiteShell";
-import { reviews } from "@/lib/reviewData";
+import { reviewCategories, reviewPath, reviews, type ReviewCategory } from "@/lib/reviewData";
+
+const categoryOrder: ReviewCategory[] = ["medical-alerts", "fall-prevention", "home-safety"];
 
 export default function Reviews() {
   return (
@@ -14,26 +16,33 @@ export default function Reviews() {
           <div className="shell">
             <p className="eyebrow">The review desk</p>
             <h1>Useful facts. Plain limits. No borrowed hype.</h1>
-            <p className="lede">We start with current manufacturer materials, setup instructions, terms, and privacy notes. These are <strong>research-based guides</strong>, not personal test scores.</p>
-            <div className="status-line"><SearchCheck aria-hidden="true" /><span>6 medical-alert research briefs · updated September 2026</span></div>
+            <p className="lede">We start with current manufacturer materials, retailer listings, setup instructions, terms, and published safety guidance. These are <strong>research-based guides</strong>, not personal test scores.</p>
+            <div className="status-line"><SearchCheck aria-hidden="true" /><span>{reviews.length} research briefs · updated December 2026</span></div>
           </div>
         </section>
 
-        <section className="review-index shell" aria-labelledby="medical-alert-briefs">
-          <div className="section-kicker"><span>01</span><h2 id="medical-alert-briefs">Medical-alert briefs</h2></div>
-          <div className="review-grid">
-            {reviews.map((review, index) => (
-              <article key={review.slug} className="review-card">
-                <span className="review-number">{String(index + 1).padStart(2, "0")}</span>
-                <p className="card-label">{review.format}</p>
-                <h3>{review.product}</h3>
-                <p className="review-brand">{review.brand}</p>
-                <p>{review.summary}</p>
-                <Link href={`/reviews/medical-alerts/${review.slug}`} className="text-link">Read the research brief <ArrowRight aria-hidden="true" /></Link>
-              </article>
-            ))}
-          </div>
-        </section>
+        {categoryOrder.map((key, sectionIndex) => {
+          const items = reviews.filter((review) => review.category === key);
+          if (!items.length) return null;
+          const headingId = `${key}-briefs`;
+          return (
+            <section key={key} className="review-index shell" aria-labelledby={headingId}>
+              <div className="section-kicker"><span>{String(sectionIndex + 1).padStart(2, "0")}</span><h2 id={headingId}>{reviewCategories[key].label}</h2></div>
+              <div className="review-grid">
+                {items.map((review, index) => (
+                  <article key={review.slug} className="review-card">
+                    <span className="review-number">{String(index + 1).padStart(2, "0")}</span>
+                    <p className="card-label">{review.format}</p>
+                    <h3>{review.product}</h3>
+                    <p className="review-brand">{review.brand}</p>
+                    <p>{review.summary}</p>
+                    <Link href={reviewPath(review)} className="text-link">Read the research brief <ArrowRight aria-hidden="true" /></Link>
+                  </article>
+                ))}
+              </div>
+            </section>
+          );
+        })}
 
         <section className="editorial-promise">
           <div className="shell promise-grid">
