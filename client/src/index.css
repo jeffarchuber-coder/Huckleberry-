@@ -539,7 +539,7 @@
   right: max(20px, calc((100vw - 1180px) / 2));
   width: 92px;
   height: 92px;
-  background: url("https://files.manuscdn.com/user_upload_by_module/session_file/310519663816397374/ZyfWFJIeoDYmFyeJ.webp") center / contain no-repeat;
+  background: url("/media/ZyfWFJIeoDYmFyeJ.webp") center / contain no-repeat;
   content: "";
   opacity: 0.065;
   pointer-events: none;
@@ -783,7 +783,7 @@
   bottom: 2.5rem;
   width: min(22vw, 220px);
   aspect-ratio: 1;
-  background: url("https://files.manuscdn.com/user_upload_by_module/session_file/310519663816397374/ZyfWFJIeoDYmFyeJ.webp") center / contain no-repeat;
+  background: url("/media/ZyfWFJIeoDYmFyeJ.webp") center / contain no-repeat;
   content: "";
   opacity: 0.055;
   pointer-events: none;
@@ -1471,7 +1471,7 @@
 .mobile-nav a:hover, .mobile-nav a:focus-visible { color: #fffaf1; background: #a84121; }
 
 .section-hero { position: relative; padding: clamp(4.5rem, 9vw, 8rem) 0; background: #f5efe2; }
-.section-hero::after { position: absolute; right: max(20px, calc((100vw - 1180px) / 2)); bottom: 1.3rem; width: min(22vw, 220px); aspect-ratio: 3 / 2; background: url("https://files.manuscdn.com/user_upload_by_module/session_file/310519663816397374/XryRTEDucoaMiDEt.png") center / 165% auto no-repeat; content: ""; opacity: 0.05; pointer-events: none; }
+.section-hero::after { position: absolute; right: max(20px, calc((100vw - 1180px) / 2)); bottom: 1.3rem; width: min(22vw, 220px); aspect-ratio: 3 / 2; background: url("/media/XryRTEDucoaMiDEt.png") center / 165% auto no-repeat; content: ""; opacity: 0.05; pointer-events: none; }
 .review-hero h1, .about-hero h1 { max-width: 15ch; margin: 0; color: #2a2521; font-size: clamp(3rem, 6vw, 6rem); letter-spacing: -0.06em; line-height: 0.95; }
 .status-line { display: inline-flex; align-items: center; gap: 0.55rem; border-top: 1px solid #cfc3b4; padding-top: 1rem; color: #5d534a; font-size: 0.8rem; font-weight: 800; }
 .status-line svg { width: 1.2rem; color: #a84121; }
