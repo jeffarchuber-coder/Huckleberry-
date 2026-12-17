@@ -15,15 +15,15 @@ export const RESPONSE_TIME = "five business days";
 
 export const IMG = {
   heroWalk:
-    "https://files.manuscdn.com/user_upload_by_module/session_file/310519663816397374/rsdIEdnyHLMsEAWb.jpg",
+    "/media/rsdIEdnyHLMsEAWb.jpg",
   grabBar:
-    "https://files.manuscdn.com/user_upload_by_module/session_file/310519663816397374/NTtzGvxxwEPrBqmb.jpg",
+    "/media/NTtzGvxxwEPrBqmb.jpg",
   heroWide640:
-    "https://files.manuscdn.com/user_upload_by_module/session_file/310519663816397374/epozuWjcAYSjgkWq.webp",
+    "/media/epozuWjcAYSjgkWq.webp",
   heroWide960:
-    "https://files.manuscdn.com/user_upload_by_module/session_file/310519663816397374/UDjBGNiKiQuKJPwO.webp",
+    "/media/UDjBGNiKiQuKJPwO.webp",
   heroWide1440:
-    "https://files.manuscdn.com/user_upload_by_module/session_file/310519663816397374/XjEyXmzpuIBJhEcy.webp",
+    "/media/XjEyXmzpuIBJhEcy.webp",
 };
 
 /** Verified market facts. Each one links to the page the number comes from. */

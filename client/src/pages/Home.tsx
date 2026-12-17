@@ -7,10 +7,10 @@ import { PageMeta } from "@/components/PageMeta";
 import { SiteShell } from "@/components/SiteShell";
 import { SignupForm } from "@/components/SignupForm";
 
-const HERO_640 = "https://files.manuscdn.com/user_upload_by_module/session_file/310519663816397374/epozuWjcAYSjgkWq.webp";
-const HERO_960 = "https://files.manuscdn.com/user_upload_by_module/session_file/310519663816397374/UDjBGNiKiQuKJPwO.webp";
-const HERO_1440 = "https://files.manuscdn.com/user_upload_by_module/session_file/310519663816397374/XjEyXmzpuIBJhEcy.webp";
-const DETAIL_URL = "https://files.manuscdn.com/user_upload_by_module/session_file/310519663816397374/NTtzGvxxwEPrBqmb.jpg";
+const HERO_640 = "/media/epozuWjcAYSjgkWq.webp";
+const HERO_960 = "/media/UDjBGNiKiQuKJPwO.webp";
+const HERO_1440 = "/media/XjEyXmzpuIBJhEcy.webp";
+const DETAIL_URL = "/media/NTtzGvxxwEPrBqmb.jpg";
 
 const rooms = [
   ["Entryway", "Threshold height, loose mats, porch lighting, and where the spare key really is."],
