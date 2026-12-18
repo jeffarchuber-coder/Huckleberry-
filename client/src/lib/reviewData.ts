@@ -209,11 +209,6 @@ export const guides = [
       ["Plan for an outage", "A connected device can be useful, but it does not replace an emergency plan. Decide in advance what happens when power, Wi-Fi, or cell service is unavailable."]
     ]
     },
-    }
-  ];
-  
-  export const FALL_PREVENTION_SOURCE = "https://www.cdc.gov/steadi/index.html";
-  export const MEDICAL_ALERT_CONTEXT_SOURCE = "https://www.ncoa.org/product-resources/medical-alert-systems/";
     {
         slug: "staying-home-safely-and-affordably",
             label: "Aging in place",
@@ -268,7 +263,7 @@ export const guides = [
                                                       
                                                       Sources: CDC older adult falls resources; National Institute on Aging home safety guidance; CareScout Cost of Care Survey 2025 national medians; Medicare, Medicaid, VA, and USDA home-modification program summaries checked December 18, 2026.`]
                                                           ]
-                                                            }  }
+  }
 ];
 
 export const FALL_PREVENTION_SOURCE = "https://www.cdc.gov/steadi/index.html";
