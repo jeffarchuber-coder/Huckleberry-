@@ -208,7 +208,67 @@ export const guides = [
       ["Read the privacy policy", "If a device tracks location, movement, audio, or household conditions, everyone involved should know what data is collected, who can see it, and how an account is closed."],
       ["Plan for an outage", "A connected device can be useful, but it does not replace an emergency plan. Decide in advance what happens when power, Wi-Fi, or cell service is unavailable."]
     ]
-  }
+    },
+    }
+  ];
+  
+  export const FALL_PREVENTION_SOURCE = "https://www.cdc.gov/steadi/index.html";
+  export const MEDICAL_ALERT_CONTEXT_SOURCE = "https://www.ncoa.org/product-resources/medical-alert-systems/";
+    {
+        slug: "staying-home-safely-and-affordably",
+            label: "Aging in place",
+                title: "Staying Home, Safely and Affordably: A Practical Guide to Aging in Place",
+                    deck: "Most older Americans want the same thing: to stay in the home they know, near the people and places they love. Aging in place can make that possible. It can also be the most economical choice, but only when the home is made safe early and help is added in the right amount. The good news is that the cheapest safe plan usually starts small. A few low-cost fixes, a room-by-room safety check, and a few targeted hours of help each week can prevent the fall or crisis that forces a much more expensive move.",
+                        sections: [
+                              ["Start with fall prevention", `Falls are the biggest threat to staying home. More than one in four older adults reports falling each year, according to the CDC. The goal is not to wrap the house in bubble wrap. It is to fix the places where falls are most likely: the bathroom, the stairs, and the path from bed to bathroom at night.
+                              
+                              Start here:
+                              - Install grab bars by the toilet, tub, and shower.
+                              - Add nonslip surfaces in the tub and shower.
+                              - Put handrails on both sides of stairs where possible.
+                              - Improve lighting on stairs, hallways, and entryways.
+                              - Add night lights along the bed-to-bathroom path.
+                              - Remove throw rugs, or secure them so they cannot slide.
+                              - Clear cords, clutter, and low obstacles from walkways.
+                              - Keep everyday items between waist and shoulder height.
+                              
+                              Safety is not only about the house. Ask a doctor to review medicines that can cause dizziness, check vision regularly, and build strength and balance with appropriate exercise. A safer body and a safer home work together.`],
+                                    ["Do a room-by-room check", `Walk through the home slowly and look at it the way a visitor would. In the kitchen, are heavy pans stored overhead? In the bedroom, is the path to the bathroom dark? In the living room, are cords crossing the floor? At the front steps, is there a sturdy rail?
+                                    
+                                    Fix immediate dangers first. Then make a short list of bigger projects, such as a ramp, a walk-in shower, or wider doorways. Planning those projects before they are urgent usually costs less than rushing after an injury.`],
+                                          ["Run the money math honestly", `Staying home is often cheaper than assisted living when only a few hours of help are needed. It stops being cheaper when paid care approaches full time.
+                                          
+                                          Recent national medians put assisted living at about **$6,200 per month**. A non-medical in-home caregiver costs about **$35 per hour** nationally. At ten hours of help per week, that is roughly **$1,500 per month**. At forty-four hours per week, it can exceed the cost of assisted living.
+                                          
+                                          That is why targeted help matters. Pay for the tasks that protect safety and independence, such as bathing help, housekeeping, meal preparation, rides, or medication reminders. Family, neighbors, volunteers, meal programs, and adult day programs may fill some gaps at lower cost.
+                                          
+                                          Also count the full cost of home: mortgage or rent, taxes, insurance, utilities, food, repairs, transportation, and home modifications. The right comparison is total monthly cost at home versus total monthly cost elsewhere, not care cost alone.`],
+                                                ["Who pays for home modifications?", `This is where many families are surprised. Original Medicare generally does not pay for grab bars, ramps, stair lifts, or bathroom conversions. Some Medicare Advantage plans cover bathroom safety devices, so check the specific plan.
+                                                
+                                                Other help may be available:
+                                                - Medicaid home and community-based waivers may cover home modifications when they are part of a care plan. Rules and waitlists vary by state.
+                                                - VA grants, including HISA grants for eligible veterans, may help with home changes.
+                                                - USDA Section 504 grants may help very-low-income rural homeowners age sixty-two and older with repairs.
+                                                - Local programs through the Area Agency on Aging may offer safety checks, minor repairs, meals, rides, or caregiver support.
+                                                
+                                                A good first call is the Eldercare Locator at **800-677-1116**, which connects you with local aging services.`],
+                                                      ["Make a plan before a crisis", `Aging in place works best when it is a plan, not a hope. Decide what would trigger more help, who would provide it, and what budget is realistic. Talk with family early, while choices are calm and clear.
+                                                      
+                                                      Ask these questions:
+                                                      1. What parts of the home feel unsafe today?
+                                                      2. Which daily tasks are getting harder?
+                                                      3. How many hours of help would make home work well?
+                                                      4. What would that help cost each month?
+                                                      5. Which local programs could reduce the cost?
+                                                      6. What change would mean home is no longer the safest option?
+                                                      
+                                                      Staying home safely and affordably is possible for many older Americans. Start with the bathroom, stairs, and night path. Add help where it counts. Check who might help pay. Plan early, and home can remain home for longer.
+                                                      
+                                                      Listen to the companion My Huckleberry Life podcast episode, "Staying Home, Safely and Affordably," for a short conversation on fall prevention, care costs, and who pays for home modifications.
+                                                      
+                                                      Sources: CDC older adult falls resources; National Institute on Aging home safety guidance; CareScout Cost of Care Survey 2025 national medians; Medicare, Medicaid, VA, and USDA home-modification program summaries checked December 18, 2026.`]
+                                                          ]
+                                                            }  }
 ];
 
 export const FALL_PREVENTION_SOURCE = "https://www.cdc.gov/steadi/index.html";
